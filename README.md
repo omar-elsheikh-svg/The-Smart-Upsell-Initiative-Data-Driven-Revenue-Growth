@@ -1,3 +1,4 @@
+
 # 🎯 The Smart Upsell Initiative: Telecom Revenue Optimization
 
 ![Python](https://img.shields.io/badge/Python-3.10%2B-blue?logo=python&logoColor=white)
@@ -41,7 +42,7 @@ To maximize campaign efficiency and precision, the standard `0.5` probability th
 
 | Feature Importance | Threshold Optimization |
 | :---: | :---: |
-| <img src="assets/image_ef89e4.png" width="400" alt="Feature Importance"> | <img src="assets/image_ef89c9.png" width="400" alt="F1 vs Threshold"> |
+| <img src="https://github.com/user-attachments/assets/a1b013f7-2f08-4d1c-bc5d-00339bc7ea06" width="450" alt="Feature Importance" /> | <img src="https://github.com/user-attachments/assets/cc05cb35-665f-46a2-844e-5cd138b973eb" width="450" alt="F1 vs Threshold" /> |
 | *Top drivers for customer upgrades: Revenue trajectory, Volumetric consumption, and Overall spending.* | *Finding the optimal decision threshold (0.685) to maximize precision.* |
 
 ---
